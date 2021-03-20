@@ -9,6 +9,6 @@ Kubernetes Books/References
 1.  The Docker Book by James Turnbull
 1.  Gettting Started with Kubernetes
 
-https://www.linuxvoice.com/linux-101-get-the-most-out-of-systemd/
-rhcsa/rhce redhat linux certification study guide sixth edition
+https://www.linuxvoice.com/linux-101-get-the-most-out-of-systemd/rhcsa/rhce redhat linux certification study guide sixth edition
+
 https://www.slideshare.net/hossainreja/introduction-to-embedded-linux
