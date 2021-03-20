@@ -1,9 +1,7 @@
 Practice everyday:
 **********************
 
-==========
 ==>Node<==
-==========
 
 ==> Schedule
 kubectl drain node1 - new pods are moved to other nodes
