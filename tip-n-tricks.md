@@ -72,3 +72,4 @@ example:
 15. export
 	export doy="--dry-run=client -o yaml"
 
+[Back to K8s home](https://github.com/basireddym/Kubernetes/wiki/)
